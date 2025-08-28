@@ -1,0 +1,204 @@
+{
+  "calendly_integration": {
+    "api_settings": {
+      "personal_access_token": "CALENDLY_PERSONAL_ACCESS_TOKEN",
+      "api_base_url": "https://api.calendly.com",
+      "webhook_endpoint": "http://localhost:8000/webhooks/calendly",
+      "user_uri": "https://api.calendly.com/users/YOUR_USER_UUID"
+    },
+    "event_types": {
+      "automation_audit": {
+        "name": "Free Automation Audit",
+        "duration": 15,
+        "description": "15-minute operational efficiency review for service businesses",
+        "location": "Zoom (link provided after booking)",
+        "questions": [
+          {
+            "question": "What's your biggest operational challenge?",
+            "type": "text",
+            "required": true
+          },
+          {
+            "question": "How many hours weekly do manual processes consume?",
+            "type": "multiple_choice",
+            "options": ["5-10 hours", "10-20 hours", "20+ hours", "Not sure"],
+            "required": true
+          },
+          {
+            "question": "What's your current automation experience?", 
+            "type": "multiple_choice",
+            "options": ["None", "Basic tools", "Some automation", "Advanced"],
+            "required": true
+          },
+          {
+            "question": "Annual revenue range?",
+            "type": "multiple_choice", 
+            "options": ["Under $1M", "$1M-$5M", "$5M-$25M", "$25M+"],
+            "required": false
+          }
+        ]
+      }
+    },
+    "scheduling_preferences": {
+      "buffer_time_minutes": 15,
+      "max_events_per_day": 8,
+      "advance_booking_days": 14,
+      "cancellation_policy": "24_hours_notice"
+    }
+  },
+  "convertkit_integration": {
+    "api_settings": {
+      "api_key": "CONVERTKIT_API_KEY", 
+      "api_secret": "CONVERTKIT_API_SECRET",
+      "api_base_url": "https://api.convertkit.com/v3"
+    },
+    "tags": {
+      "linkedin_lead": "linkedin-authority-lead",
+      "qualified_prospect": "qualified-automation-prospect", 
+      "meeting_booked": "audit-meeting-booked",
+      "meeting_completed": "audit-completed",
+      "proposal_sent": "proposal-sent",
+      "client_onboarded": "new-client"
+    },
+    "sequences": {
+      "linkedin_nurture": {
+        "sequence_id": "SEQUENCE_ID_HERE",
+        "trigger": "linkedin_connection_made",
+        "description": "Post-connection LinkedIn lead nurturing"
+      },
+      "audit_follow_up": {
+        "sequence_id": "SEQUENCE_ID_HERE", 
+        "trigger": "audit_meeting_completed",
+        "description": "Follow-up sequence after audit meeting"
+      },
+      "proposal_follow_up": {
+        "sequence_id": "SEQUENCE_ID_HERE",
+        "trigger": "proposal_sent", 
+        "description": "Follow-up sequence for proposal review"
+      }
+    }
+  },
+  "crm_integration": {
+    "type": "custom",
+    "database_connection": {
+      "type": "postgresql",
+      "host": "localhost",
+      "port": 5432,
+      "database": "entelech_crm",
+      "username": "crm_user",
+      "password": "CRM_DATABASE_PASSWORD"
+    },
+    "lead_sources": {
+      "linkedin_organic": "LinkedIn Authority System",
+      "linkedin_connection": "LinkedIn Connection Request",
+      "linkedin_dm": "LinkedIn Direct Message",
+      "linkedin_engagement": "LinkedIn Post Engagement"
+    },
+    "lead_stages": {
+      "new_connection": 1,
+      "dm_sequence_active": 2, 
+      "audit_scheduled": 3,
+      "audit_completed": 4,
+      "proposal_stage": 5,
+      "client_onboarded": 6
+    }
+  },
+  "zapier_integration": {
+    "webhook_endpoints": {
+      "new_connection": "https://hooks.zapier.com/hooks/catch/YOUR_HOOK_ID/new_connection",
+      "meeting_booked": "https://hooks.zapier.com/hooks/catch/YOUR_HOOK_ID/meeting_booked",
+      "lead_qualified": "https://hooks.zapier.com/hooks/catch/YOUR_HOOK_ID/lead_qualified"
+    },
+    "connected_apps": [
+      "Google Sheets (lead tracking)",
+      "Slack (team notifications)",
+      "Gmail (follow-up emails)",
+      "Calendly (meeting scheduling)"
+    ]
+  },
+  "slack_notifications": {
+    "webhook_url": "SLACK_WEBHOOK_URL",
+    "channels": {
+      "alerts": "#linkedin-system-alerts",
+      "leads": "#new-leads",
+      "meetings": "#scheduled-meetings"
+    },
+    "notification_triggers": [
+      "new_qualified_lead",
+      "meeting_booked", 
+      "system_error",
+      "daily_summary",
+      "weekly_report"
+    ]
+  },
+  "email_integration": {
+    "smtp_settings": {
+      "server": "smtp.gmail.com",
+      "port": 587,
+      "username": "YOUR_EMAIL@gmail.com",
+      "password": "EMAIL_APP_PASSWORD",
+      "use_tls": true
+    },
+    "email_templates": {
+      "audit_confirmation": {
+        "subject": "Your automation audit is confirmed - here's what to expect",
+        "template_file": "templates/email/audit_confirmation.html"
+      },
+      "audit_reminder": {
+        "subject": "Reminder: Your automation audit is tomorrow",
+        "template_file": "templates/email/audit_reminder.html"
+      },
+      "audit_follow_up": {
+        "subject": "Your automation opportunities - next steps",
+        "template_file": "templates/email/audit_follow_up.html"
+      }
+    }
+  },
+  "analytics_integration": {
+    "google_analytics": {
+      "tracking_id": "GA_TRACKING_ID",
+      "events_to_track": [
+        "linkedin_connection_made",
+        "dm_sequence_started",
+        "meeting_booked",
+        "proposal_requested"
+      ]
+    },
+    "custom_dashboard": {
+      "enabled": true,
+      "port": 8080,
+      "authentication": "basic",
+      "username": "admin",
+      "password": "DASHBOARD_PASSWORD"
+    }
+  },
+  "backup_integration": {
+    "google_drive": {
+      "service_account_file": "service_account.json",
+      "backup_folder_id": "GOOGLE_DRIVE_FOLDER_ID",
+      "backup_frequency": "daily",
+      "retention_days": 90
+    },
+    "aws_s3": {
+      "access_key_id": "AWS_ACCESS_KEY_ID",
+      "secret_access_key": "AWS_SECRET_ACCESS_KEY",
+      "bucket_name": "entelech-linkedin-backups",
+      "region": "us-east-1"
+    }
+  },
+  "monitoring_integration": {
+    "uptime_robot": {
+      "api_key": "UPTIME_ROBOT_API_KEY",
+      "monitor_urls": [
+        "http://localhost:8000/health",
+        "http://localhost:8080/dashboard"
+      ]
+    },
+    "sentry": {
+      "dsn": "SENTRY_DSN",
+      "environment": "production",
+      "error_reporting": true,
+      "performance_monitoring": true
+    }
+  }
+}

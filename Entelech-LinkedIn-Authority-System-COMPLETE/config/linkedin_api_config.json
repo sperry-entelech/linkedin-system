@@ -1,0 +1,92 @@
+{
+  "api_settings": {
+    "client_id": "YOUR_LINKEDIN_CLIENT_ID",
+    "client_secret": "YOUR_LINKEDIN_CLIENT_SECRET",
+    "redirect_uri": "http://localhost:8000/callback",
+    "scope": [
+      "r_liteprofile",
+      "r_emailaddress", 
+      "w_member_social",
+      "r_organization_social"
+    ],
+    "api_version": "v2",
+    "base_url": "https://api.linkedin.com"
+  },
+  "authentication": {
+    "access_token": "LINKEDIN_ACCESS_TOKEN",
+    "refresh_token": "LINKEDIN_REFRESH_TOKEN",
+    "expires_in": 5184000,
+    "token_refresh_threshold_hours": 24
+  },
+  "rate_limits": {
+    "posts_per_day": 250,
+    "messages_per_day": 100,
+    "connections_per_day": 25,
+    "api_calls_per_hour": 500,
+    "search_requests_per_hour": 100,
+    "profile_views_per_day": 1000
+  },
+  "posting_settings": {
+    "default_visibility": "PUBLIC",
+    "enable_comments": true,
+    "enable_sharing": true,
+    "auto_hashtags": true,
+    "max_hashtags": 3,
+    "content_max_length": 3000
+  },
+  "messaging_settings": {
+    "connection_request_max_length": 300,
+    "direct_message_max_length": 8000,
+    "personalization_required": true,
+    "follow_up_delay_hours": 24,
+    "max_follow_ups": 5
+  },
+  "search_settings": {
+    "target_industries": [
+      "Transportation",
+      "Construction", 
+      "Healthcare",
+      "Field Services",
+      "Professional Services",
+      "Manufacturing"
+    ],
+    "target_job_titles": [
+      "CEO",
+      "Owner", 
+      "President",
+      "VP Operations",
+      "Operations Manager",
+      "General Manager",
+      "COO"
+    ],
+    "target_company_sizes": [
+      "11-50 employees",
+      "51-200 employees",
+      "201-500 employees"
+    ],
+    "target_locations": [
+      "Greater Richmond Area",
+      "Virginia",
+      "Washington DC Metropolitan Area",
+      "North Carolina"
+    ]
+  },
+  "compliance": {
+    "respect_rate_limits": true,
+    "use_official_apis_only": true,
+    "follow_linkedin_terms": true,
+    "implement_exponential_backoff": true,
+    "log_all_api_calls": true
+  },
+  "error_handling": {
+    "max_retries": 3,
+    "retry_delay_seconds": 30,
+    "exponential_backoff": true,
+    "fallback_actions": {
+      "api_failure": "log_and_continue",
+      "rate_limit": "wait_and_retry",
+      "authentication_error": "refresh_token",
+      "network_error": "retry_with_backoff"
+    }
+  }
+}

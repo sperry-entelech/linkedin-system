@@ -1,0 +1,83 @@
+{
+  "system_info": {
+    "name": "Entelech LinkedIn Authority System",
+    "version": "1.0.0",
+    "description": "TNT case study leveraged for systematic LinkedIn lead generation",
+    "target_leads_monthly": 12
+  },
+  "scheduling": {
+    "post_time": "12:15",
+    "engagement_time": "12:30",
+    "engagement_duration_minutes": 60,
+    "connection_time": "14:00", 
+    "dm_processing_time": "17:00",
+    "lead_capture_time": "18:00",
+    "timezone": "EST",
+    "active_days": ["monday", "tuesday", "wednesday", "thursday", "friday"]
+  },
+  "performance_targets": {
+    "month_1": {
+      "posts_published": 30,
+      "engagements_made": 500,
+      "connections_sent": 125,
+      "connection_acceptance_rate": 0.25,
+      "dm_response_rate": 0.15,
+      "qualified_leads": 12,
+      "meetings_booked": 8,
+      "new_clients": 2
+    },
+    "month_3": {
+      "posts_published": 90,
+      "engagements_made": 1500,
+      "connections_sent": 375,
+      "connection_acceptance_rate": 0.30,
+      "dm_response_rate": 0.20,
+      "qualified_leads": 30,
+      "meetings_booked": 20,
+      "new_clients": 5
+    },
+    "month_6": {
+      "qualified_leads": 40,
+      "meetings_booked": 25,
+      "new_clients": 8,
+      "monthly_revenue": 25000
+    }
+  },
+  "tnt_metrics": {
+    "time_saved_weekly": "15+ hours",
+    "automation_rate": 95,
+    "pipeline_increase": 40,
+    "response_time_improvement": "4+ hours to <5 minutes",
+    "implementation_timeline": "5 days",
+    "roi_timeline": "immediate",
+    "corporate_identification_rate": 95,
+    "process_time_reduction": "47 minutes to 3 minutes"
+  },
+  "content_strategy": {
+    "rotation_cycle_days": 28,
+    "themes_per_cycle": 4,
+    "posts_per_theme": 7,
+    "optimal_posting_time": "12:15",
+    "hashtag_count": 3,
+    "target_engagement_rate": 0.05
+  },
+  "database": {
+    "type": "sqlite",
+    "filename": "linkedin_authority_master.db",
+    "backup_frequency": "daily",
+    "retention_days": 365
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "filename": "logs/linkedin_authority.log",
+    "max_size_mb": 50,
+    "backup_count": 5
+  },
+  "alerts": {
+    "email_notifications": true,
+    "critical_alerts": ["api_failure", "database_error", "scheduling_failure"],
+    "warning_alerts": ["low_performance", "rate_limit_approaching"],
+    "notification_email": "alerts@entelech.com"
+  }
+}

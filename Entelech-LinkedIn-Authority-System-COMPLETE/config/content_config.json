@@ -1,0 +1,106 @@
+{
+  "content_strategy": {
+    "rotation_schedule": {
+      "week_1_theme": "time_savings_focus",
+      "week_2_theme": "revenue_impact", 
+      "week_3_theme": "industry_expertise",
+      "week_4_theme": "behind_the_scenes"
+    },
+    "post_variations_per_theme": 7,
+    "content_freshness_days": 90
+  },
+  "hashtag_strategy": {
+    "primary_hashtags": [
+      "#ServiceBusinessAutomation",
+      "#ProcessOptimization", 
+      "#BusinessEfficiency",
+      "#OperationalExcellence",
+      "#AutomationROI"
+    ],
+    "industry_hashtags": {
+      "transportation": ["#Transportation", "#Logistics", "#FleetManagement"],
+      "construction": ["#Construction", "#GeneralContractor", "#ProjectManagement"],
+      "healthcare": ["#Healthcare", "#MedicalPractice", "#HealthTech"],
+      "field_services": ["#FieldService", "#ServiceTech", "#HVAC"],
+      "professional_services": ["#ProfessionalServices", "#Consulting", "#BusinessServices"]
+    },
+    "engagement_hashtags": [
+      "#SmallBusiness",
+      "#BusinessGrowth", 
+      "#Entrepreneurship",
+      "#Leadership"
+    ]
+  },
+  "content_templates": {
+    "time_savings_focus": [
+      {
+        "template_id": "tnt_time_savings_1",
+        "content": "Before Entelech: TNT manually processed every website inquiry\n\n❌ 3+ hours daily on lead qualification\n❌ 47% of corporate prospects went unidentified\n❌ Response time averaged 4+ hours\n❌ Revenue loss from missed opportunities\n\nAfter our automation implementation:\n\n✅ 2-minute automated lead scoring\n✅ 95% corporate prospect identification rate\n✅ <5 minute response time to all inquiries\n✅ 40% increase in qualified pipeline\n\nThe result? TNT saves 15+ hours weekly while capturing significantly more revenue.\n\nThis is what happens when you stop treating automation as \"nice to have\" and start treating it as competitive advantage.\n\nWhat manual process is costing your business the most time?\n\n#ServiceBusinessAutomation #ProcessOptimization #BusinessEfficiency",
+        "engagement_question": "What manual process is costing your business the most time?"
+      },
+      {
+        "template_id": "tnt_time_savings_2", 
+        "content": "\"How much time does your team spend on manual lead qualification?\"\n\nTNT Limousine's answer before automation: 47 minutes per inquiry. \n\nThat's 15+ hours weekly for a moderate-volume service business.\n\nThe manual process:\n→ Website inquiry received\n→ Manual review of request details\n→ Company research and qualification\n→ Service availability check\n→ Pricing calculation\n→ Response drafting and sending\n→ Follow-up scheduling\n\nTotal time: Nearly an hour per lead.\n\nAfter implementing our automation:\n→ Instant inquiry classification\n→ Automatic corporate identification\n→ Real-time pricing generation\n→ Immediate branded response\n→ Automated follow-up sequences\n\nTotal time: 3 minutes (mostly human review).\n\nResult: TNT recovered 15+ hours weekly and increased qualified pipeline by 40%.\n\nTime is your most valuable resource. How are you protecting it?\n\n#TimeManagement #ProcessAutomation #ServiceBusinessGrowth",
+        "engagement_question": "How are you protecting your most valuable resource?"
+      }
+    ],
+    "revenue_impact": [
+      {
+        "template_id": "tnt_revenue_1",
+        "content": "\"We're losing potential customers but don't know why.\"\n\nThis was TNT Limousine's challenge before our automation implementation.\n\nThe hidden revenue leak:\n→ 47% of corporate prospects went unidentified\n→ Response times averaged 4+ hours\n→ Follow-up inconsistency\n→ Pricing delays killed momentum\n\nWe built them an intelligent prospect identification system:\n\n🎯 Instant corporate flagging based on company names\n🎯 Email domain analysis for business classification\n🎯 Group size detection for high-value opportunities\n🎯 Automated pricing with ROI calculators\n🎯 Immediate response system\n\nResults in first 90 days:\n✅ 95% corporate identification rate\n✅ 40% increase in qualified pipeline\n✅ <5 minute response time\n✅ Immediate ROI from first qualified lead\n\nThe system paid for itself with the first corporate booking.\n\nWhat revenue is hiding in your current lead flow?\n\n#RevenueGrowth #LeadQualification #ServiceBusinessAutomation",
+        "engagement_question": "What revenue is hiding in your current lead flow?"
+      }
+    ],
+    "industry_expertise": [
+      {
+        "template_id": "industry_mistakes_1",
+        "content": "I've seen service businesses make the same automation mistakes repeatedly.\n\nHere are the 3 costliest ones (based on our TNT Limousine implementation):\n\n❌ MISTAKE #1: Automating the wrong processes first\n→ TNT initially wanted to automate invoicing\n→ Real problem: Lead qualification took 3+ hours daily\n→ We automated lead processing first = immediate 15-hour weekly savings\n\n❌ MISTAKE #2: Building disconnected systems\n→ Their website, dispatch, and email systems couldn't talk\n→ We integrated all three with centralized prospect database\n→ Result: Seamless lead flow from inquiry to booking\n\n❌ MISTAKE #3: Ignoring existing data goldmines\n→ TNT had 2+ years of booking data sitting unused\n→ We turned it into corporate prospect identification system\n→ Discovered $50K+ annual revenue in existing relationships\n\nThe lesson: Strategy before tools. Integration before automation.\n\nWhat automation mistake is your industry making repeatedly?\n\n#BusinessAutomation #ServiceIndustry #ProcessImprovement",
+        "engagement_question": "What automation mistake is your industry making repeatedly?"
+      }
+    ],
+    "behind_the_scenes": [
+      {
+        "template_id": "implementation_process_1",
+        "content": "\"How exactly did you automate TNT's lead qualification?\"\n\nGreat question. Here's the 5-step process:\n\n🔍 STEP 1: Audit current workflow\n→ Documented their 47-minute manual process\n→ Identified 6 decision points computers could handle\n→ Found data sources they weren't using\n\n⚙️ STEP 2: Design intelligent classification\n→ Company name = automatic corporate flag\n→ Business email domain = priority scoring\n→ Group size + service type = qualification rating\n\n🔗 STEP 3: Integrate existing systems\n→ Website form → automatic prospect database entry\n→ FastTrack dispatch data → corporate opportunity identification\n→ Email system → instant branded responses\n\n🎯 STEP 4: Create feedback loops\n→ ROI calculator for instant value propositions\n→ Admin dashboard for team oversight\n→ Performance analytics for continuous optimization\n\n📈 STEP 5: Monitor and optimize\n→ 95% accuracy rate on corporate identification\n→ 40% increase in qualified pipeline\n→ 15+ hours weekly time savings\n\nTotal implementation time: 5 days\nROI timeline: Immediate (first qualified lead paid for entire system)\n\nThis is how you turn manual processes into competitive advantages.\n\nWhat's your biggest manual bottleneck right now?\n\n#ProcessAutomation #BusinessEfficiency #ServiceBusinessGrowth",
+        "engagement_question": "What's your biggest manual bottleneck right now?"
+      }
+    ]
+  },
+  "engagement_ctas": {
+    "question_based": [
+      "What manual process is costing your business the most time?",
+      "How much revenue is hiding in your current lead flow?",
+      "What's your biggest operational bottleneck right now?",
+      "Which process would you automate first?",
+      "How many hours weekly do manual processes consume?"
+    ],
+    "value_based": [
+      "Want to see how this could work for your business?",
+      "Ready to recover those lost hours?",
+      "Curious about your automation potential?",
+      "Interested in a 15-minute efficiency audit?"
+    ]
+  },
+  "content_personalization": {
+    "industry_variations": {
+      "transportation": "transportation and logistics companies",
+      "construction": "construction and contracting businesses",
+      "healthcare": "medical practices and healthcare services",
+      "field_services": "field service and technical companies",
+      "professional_services": "professional service firms"
+    },
+    "pain_point_mapping": {
+      "transportation": "scheduling, dispatch coordination, customer communication",
+      "construction": "project management, resource allocation, client updates",
+      "healthcare": "patient scheduling, insurance processing, follow-up care",
+      "field_services": "technician dispatch, inventory management, service reporting",
+      "professional_services": "client onboarding, project tracking, billing automation"
+    }
+  },
+  "content_quality_metrics": {
+    "target_engagement_rate": 0.05,
+    "minimum_comments": 3,
+    "target_reach": 1000,
+    "authority_indicators": ["saves", "shares", "profile_visits", "connection_requests"]
+  }
+}

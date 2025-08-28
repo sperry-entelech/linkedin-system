@@ -1,0 +1,227 @@
+{
+  "prospect_targeting": {
+    "primary_targets": {
+      "job_titles": [
+        "CEO",
+        "Owner", 
+        "President",
+        "Founder",
+        "VP Operations",
+        "Operations Manager",
+        "General Manager",
+        "COO",
+        "Managing Partner"
+      ],
+      "industries": [
+        "Transportation",
+        "Limousine Services",
+        "Construction", 
+        "General Contracting",
+        "Healthcare",
+        "Medical Practices",
+        "Field Services",
+        "HVAC",
+        "Plumbing",
+        "Electrical Services",
+        "Professional Services",
+        "Consulting",
+        "Legal Services",
+        "Accounting",
+        "Real Estate",
+        "Property Management"
+      ],
+      "company_sizes": [
+        "11-50 employees",
+        "51-200 employees", 
+        "201-500 employees"
+      ],
+      "locations": [
+        "Greater Richmond Area",
+        "Virginia",
+        "Washington DC Metropolitan Area",
+        "Maryland",
+        "North Carolina",
+        "Delaware"
+      ]
+    },
+    "qualification_criteria": {
+      "decision_maker_authority": {
+        "high_priority": ["CEO", "Owner", "President", "Founder"],
+        "medium_priority": ["VP Operations", "COO", "Managing Partner"],
+        "low_priority": ["Operations Manager", "General Manager"]
+      },
+      "company_automation_readiness": {
+        "indicators": [
+          "posts about operational challenges",
+          "mentions manual processes", 
+          "discusses scaling issues",
+          "shares efficiency content",
+          "talks about hiring challenges"
+        ],
+        "negative_indicators": [
+          "recent automation implementation",
+          "technology-first company",
+          "venture-backed startup",
+          "mentions existing automation tools"
+        ]
+      },
+      "engagement_signals": {
+        "high_value": [
+          "recent posts about business challenges",
+          "active in industry discussions",
+          "shares operational insights",
+          "engages with business content"
+        ],
+        "connection_readiness": [
+          "accepts connections frequently",
+          "responds to messages", 
+          "has 500+ connections",
+          "posts regularly"
+        ]
+      }
+    }
+  },
+  "connection_strategy": {
+    "daily_limits": {
+      "connection_requests": 25,
+      "active_days": ["monday", "tuesday", "wednesday", "thursday", "friday"],
+      "preferred_timing": "14:00-16:00 EST"
+    },
+    "message_personalization": {
+      "required_elements": [
+        "prospect_name",
+        "company_name",
+        "job_title",
+        "industry_reference"
+      ],
+      "optional_elements": [
+        "recent_post_reference",
+        "mutual_connection",
+        "company_news",
+        "industry_insight"
+      ],
+      "tnt_credibility_integration": "subtle",
+      "max_message_length": 300
+    },
+    "acceptance_rate_targets": {
+      "month_1": 0.20,
+      "month_3": 0.25, 
+      "month_6": 0.30,
+      "optimization_threshold": 0.15
+    }
+  },
+  "engagement_targeting": {
+    "content_types": [
+      "business efficiency posts",
+      "operational challenge discussions",
+      "industry-specific content",
+      "leadership and management topics",
+      "small business growth content"
+    ],
+    "engagement_timing": {
+      "optimal_window": "12:30-13:30 EST",
+      "secondary_window": "15:00-17:00 EST",
+      "avoid_times": ["early_morning", "late_evening", "weekends"]
+    },
+    "interaction_preferences": {
+      "comments_priority": "high_value_posts_only",
+      "reactions_frequency": "moderate",
+      "shares_criteria": "exceptional_relevance_only"
+    }
+  },
+  "lead_qualification": {
+    "scoring_algorithm": {
+      "job_title_weight": 25,
+      "company_size_weight": 20,
+      "industry_fit_weight": 20,
+      "engagement_level_weight": 15,
+      "geographic_weight": 10,
+      "automation_readiness_weight": 10
+    },
+    "minimum_qualification_score": 60,
+    "qualification_stages": {
+      "unqualified": "0-39",
+      "low_priority": "40-59", 
+      "qualified": "60-79",
+      "high_priority": "80-100"
+    },
+    "disqualification_criteria": [
+      "company_size_under_10",
+      "recent_automation_implementation",
+      "technology_company",
+      "non_service_business",
+      "outside_target_geography"
+    ]
+  },
+  "dm_sequence_targeting": {
+    "sequence_triggers": {
+      "connection_accepted": "start_sequence_immediately",
+      "profile_view": "monitor_for_24_hours",
+      "post_engagement": "priority_for_connection",
+      "mutual_connection": "expedited_outreach"
+    },
+    "personalization_data": {
+      "company_research": [
+        "recent_news",
+        "growth_indicators", 
+        "operational_challenges",
+        "service_offerings",
+        "team_size"
+      ],
+      "industry_insights": [
+        "common_pain_points",
+        "automation_opportunities",
+        "efficiency_benchmarks",
+        "tnt_relevant_comparisons"
+      ]
+    },
+    "response_tracking": {
+      "positive_signals": [
+        "questions_about_process",
+        "mentions_current_challenges",
+        "requests_more_information",
+        "asks_about_implementation"
+      ],
+      "neutral_signals": [
+        "polite_acknowledgment",
+        "thanks_for_connection",
+        "brief_responses"
+      ],
+      "negative_signals": [
+        "not_interested",
+        "already_have_solution",
+        "no_budget",
+        "wrong_timing"
+      ]
+    }
+  },
+  "geographic_prioritization": {
+    "tier_1_markets": {
+      "locations": ["Greater Richmond Area", "Virginia Beach", "Norfolk"],
+      "priority_multiplier": 1.2,
+      "local_references": "richmond_business_community"
+    },
+    "tier_2_markets": {
+      "locations": ["Washington DC", "Baltimore", "Charlotte", "Raleigh"],
+      "priority_multiplier": 1.0,
+      "regional_references": "mid_atlantic_region"
+    },
+    "tier_3_markets": {
+      "locations": ["Atlanta", "Philadelphia", "Nashville"],
+      "priority_multiplier": 0.8,
+      "expansion_markets": true
+    }
+  },
+  "competitor_awareness": {
+    "avoid_prospects": [
+      "current_clients_of_competitors",
+      "employees_of_automation_companies",
+      "recent_implementers"
+    ],
+    "competitive_intelligence": [
+      "track_competitor_content",
+      "monitor_client_announcements", 
+      "identify_dissatisfied_customers"
+    ]
+  }
+}
